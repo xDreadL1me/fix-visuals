@@ -1,7 +1,8 @@
 package dev.fixvisuals;
 
-import net.minecraft.client.gui.GuiGraphics;
-import net.minecraft.client.gui.screens.Screen;
+package dev.fixvisuals;
+
+import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 
 public final class FixVisualsScreen extends Screen {
